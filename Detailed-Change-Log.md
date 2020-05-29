@@ -1,9 +1,10 @@
 * 2020-05-29 09:14:44 - Documentation and Integration
+
   * Integrations
     1. Updated Git Workflow for test on develop
-	2. Docker hub integration setup
-	3. Added demo gif to documentation
-	4. Moved ProjectInformation to GitHub Wiki
+    2. Docker hub integration setup
+    3. Added demo gif to documentation
+    4. Moved ProjectInformation to GitHub Wiki
 
 * 2020-05-27 07:51:31 - Added New Currency Provider
 
