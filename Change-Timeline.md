@@ -1,5 +1,3 @@
-## Timeline of changes
-
 * 2019-05-28 15:14:47 - Enabled Debug for Unit Test, Local Server and E2E Tests.
 
 * 2019-05-29 19:36:53 - New Branch for Currency Convertor Created.
