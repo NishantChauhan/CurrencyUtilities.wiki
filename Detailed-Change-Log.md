@@ -1,6 +1,5 @@
 * 2020-05-29 09:14:44 - Documentation and Integration
- 
- * Integrations
+  * Integrations
     1. Updated Git Workflow for test on develop
 	2. Docker hub integration setup
 	3. Added demo gif to documentation
