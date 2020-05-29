@@ -159,5 +159,5 @@ Here's a starter list of developer norms:
 * 2020-05-28 07:46:37 - Documentation and Integration
 
   Integrations
-    1. Updated Git Workflow for test on master
+    1. Updated Git Workflow for test on develop
     2. Docker hub integration setup
