@@ -1,9 +1,10 @@
 * 2020-05-29 09:14:44 - Improvements to Continuous Integration
-  
+    
   * Improvements
     1. Added badge to Readme.md file
     2. Added Firefox Support for E2E Test
-
+    3. Added Heroku Deployment to Git Actions
+    
 * 2020-05-29 09:14:44 - Documentation and Integration
 
   * Integrations
