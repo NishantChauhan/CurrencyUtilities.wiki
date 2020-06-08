@@ -1,9 +1,9 @@
 * 2020-06-08 - Improvements to CI
 
-  * Improvments
+  * Improvements
     1) Archived Test and Coverage Results
     2) Added coverage to ci-test
-    3) Support for New Micorsoft Edge Chromium Browser
+    3) Support for New Microsoft Edge Chromium Browser
     4) Added quick sanity test script
   * Defects
     1) Cosmetic Spelling changes
@@ -13,9 +13,9 @@
   * Improvements
     1. Added new jobs for End to End Test of production post deployment
     2. Added test for cache response validation
-    3. Added names to the Continous Integration steps in Github Actions
+    3. Added names to the Continuous Integration steps in GitHub Actions
 
-* 2020-06-03 Resolves #16 - Issue with incorrect cache handling of backend API
+* 2020-06-03 Resolves #16 - Issue with incorrect cache handling of back end API
 
 * 2020-05-29 - Improvements to Continuous Integration
     
@@ -30,7 +30,7 @@
     1. Updated Git Workflow for test on develop
     2. Docker hub integration setup
     3. Added demo gif to documentation
-    4. Moved ProjectInformation to GitHub Wiki
+    4. Moved Project Information to GitHub Wiki
 
 * 2020-05-27 07:51:31 - Added New Currency Provider
 
@@ -84,19 +84,19 @@
     2. Prettier and Eslint integration.
     3. Added lint staged plugin and pre-commit hook.
     4. Expected Conditions in protractor for waiting for page loads
-    5. Added tests for convertor card error page
+    5. Added tests for converter card error page
 
 * 2020-04-29 - Added Error handling support
 
   * Updates
-    1. Added Convertor Error Component for backend error response
-    2. Implemented unit specs for success and error alerts for convertor card.
+    1. Added Converter Error Component for back end error response
+    2. Implemented unit specs for success and error alerts for converter card.
 
 * 2020-04-21 - Added Support for all currencies
 
   * Updates
-    1. New endpoint exposed by backend API to get supported currencies.
-    2. Displayed all supported currencies in the dropdown
+    1. New endpoint exposed by back end API to get supported currencies.
+    2. Displayed all supported currencies in the drop down
 
 * 2020-04-19 - Separated E2E protractor config for ci and local environment
 
@@ -159,16 +159,16 @@
 
 * 2019-05-31 - Conversion Feature Changes
 
-  * Currency Convertor Card
+  * Currency Converter Card
     1. Source Currency and Source Amount, Target Currency and Target Amount, Convert button.
     2. Click of Convert button text calls conversion service.
     3. Conversion service returns converted Target amount based on source amount and currencies.
-  * Add ons
+  * Add-ons
     1. Convert button shows the "Convert source currency to target currency"
     2. When source or target currency is changed the button text is also changed based on currency.
     3. While conversion is running the Target amount is disabled and button shows "Converting..." as text.
     4. Validation that source amount is mandatory. Border turn solid red.
 
 
-* 2019-05-29 - New Branch for Currency Convertor Created.
+* 2019-05-29 - New Branch for Currency Converter Created.
 * 2019-05-28 - Enabled Debug for Unit Test, Local Server and E2E Tests.
