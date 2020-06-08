@@ -1,0 +1,1 @@
+![Continuous Integration](https://github.com/NishantChauhan/CurrencyUtilities/workflows/Continuous-Integration/badge.svg?branch=develop) ![Continuous Deployment](https://github.com/NishantChauhan/CurrencyUtilities/workflows/Continuous%20Deployment/badge.svg)
