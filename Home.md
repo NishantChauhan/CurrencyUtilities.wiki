@@ -1,4 +1,4 @@
-## Project Structure
+## Initial Project Structure
 
 ```html
 \---CurrencyUtilities
